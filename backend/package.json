@@ -15,22 +15,22 @@
 	},
 	"type": "module",
 	"dependencies": {
-		"@aws-sdk/client-api-gateway": "^3.1079.0",
-		"@aws-sdk/client-apigatewaymanagementapi": "^3.1079.0",
-		"@aws-sdk/client-dynamodb": "^3.1079.0",
-		"@aws-sdk/lib-dynamodb": "^3.1079.0",
+		"@aws-sdk/client-api-gateway": "^3.1197.0",
+		"@aws-sdk/client-apigatewaymanagementapi": "^3.1197.0",
+		"@aws-sdk/client-dynamodb": "^3.1197.0",
+		"@aws-sdk/lib-dynamodb": "^3.1197.0",
 		"dotenv": "^16.6.1"
 	},
 	"devDependencies": {
-		"@aws-sdk/client-cloudformation": "^3.1079.0",
-		"@aws-sdk/client-s3": "^3.1079.0",
-		"@aws-sdk/credential-providers": "^3.1079.0",
+		"@aws-sdk/client-cloudformation": "^3.1197.0",
+		"@aws-sdk/client-s3": "^3.1197.0",
+		"@aws-sdk/credential-providers": "^3.1197.0",
 		"@tstibbs/cloud-core-utils": "github:tstibbs/cloud-core#path:/aws/utils",
-		"aws-cdk": "^2.1151.0",
+		"aws-cdk": "^2.1152.0",
 		"aws-cdk-lib": "^2.279.0",
-		"esbuild": "^0.28.1",
-		"jest": "^30.4.2",
-		"yargs": "^18.0.0"
+		"esbuild": "^0.28.2",
+		"jest": "^30.5.2",
+		"yargs": "^18.2.1"
 	},
 	"scripts": {
 		"testsynth": "cdk-tools testsynth",
